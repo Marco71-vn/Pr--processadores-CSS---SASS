@@ -1,0 +1,15 @@
+/* estilos reutilizáveis*/
+
+@mixin botao {
+  border: none;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+}

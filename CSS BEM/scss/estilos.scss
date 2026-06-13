@@ -1,0 +1,6 @@
+/* arquivo principal que importa os demais com @use*/
+@use "variaveis";
+@use "base";
+@use "mixins";
+@use "componentes";
+@use "layout";

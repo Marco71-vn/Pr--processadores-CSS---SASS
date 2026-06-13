@@ -1,0 +1,30 @@
+@use "variaveis" as *;
+@use "mixins" as *;
+
+.servicos__card {
+  padding: 2rem;
+  background-color: $cor-branca;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.depoimentos__card {
+  flex: 1;
+  padding: 2rem;
+  background-color: $cor-fundo-claro;
+  border-radius: 1rem;
+}
+
+.botao {
+  @include botao;
+  background-color: $cor-primaria;
+  color: $cor-branca;
+
+  &--home {
+    padding: 1rem 2rem;
+  }
+
+  &--contato {
+    padding: 1rem;
+  }
+}

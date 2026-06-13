@@ -1,0 +1,245 @@
+@charset "UTF-8";
+/* arquivo principal que importa os demais com @use*/
+/* cores, espaçamentos, fontes*/
+/*cores*/
+/* usado no botao*/
+/*usado */
+/* espaçamento  usado*/
+/* bordas */
+/* arquivo principal que importa os demais com @use*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BASE
+========================= */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+}
+
+/* estilos reutilizáveis*/
+/* arquivo principal que importa os demais com @use*/
+.servicos__card {
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.depoimentos__card {
+  flex: 1;
+  padding: 2rem;
+  background-color: #f3f4f6;
+  border-radius: 1rem;
+}
+
+.botao {
+  border: none;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  background-color: #2563eb;
+  color: #fff;
+}
+.botao--home {
+  padding: 1rem 2rem;
+}
+.botao--contato {
+  padding: 1rem;
+}
+
+/* arquivo principal que importa os demais com @use*/
+.cabecalho {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 5%;
+  background-color: #1f2937;
+  color: #fff;
+}
+
+.cabecalho__logo {
+  font-size: 1.8rem;
+}
+
+.cabecalho__link {
+  color: #fff;
+  text-decoration: none;
+}
+
+/* MENU */
+.cabecalho__menu {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.home {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  padding: 5rem 5%;
+  min-height: 100vh;
+  background-color: #f3f4f6;
+}
+
+.home__conteudo {
+  flex: 1;
+}
+
+.home__imagem {
+  flex: 1;
+}
+
+.home__imagem img {
+  width: 100%;
+  display: block;
+  border-radius: 1rem;
+}
+
+.home__titulo {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.home__texto {
+  margin-bottom: 2rem;
+}
+
+/* =========================
+   SOBRE (BLOCK)
+========================= */
+.sobre {
+  padding: 5rem 5%;
+}
+
+.sobre__titulo {
+  margin-bottom: 1rem;
+}
+
+.sobre__texto {
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   SERVIÇOS (BLOCK)
+========================= */
+.servicos {
+  padding: 5rem 5%;
+  background-color: #f9fafb;
+}
+
+.servicos__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.servicos__titulo {
+  margin-bottom: 1rem;
+}
+
+.servicos__descricao {
+  color: #444;
+}
+
+/* =========================
+   DEPOIMENTOS (BLOCK)
+========================= */
+.depoimentos {
+  padding: 5rem 5%;
+}
+
+.depoimentos__titulo {
+  margin-bottom: 2rem;
+}
+
+.depoimentos__lista {
+  display: flex;
+  gap: 2rem;
+}
+
+.depoimentos__texto {
+  margin-bottom: 1rem;
+}
+
+.depoimentos__cliente {
+  font-weight: bold;
+}
+
+/* =========================
+   CONTATO (BLOCK)
+========================= */
+.contato {
+  padding: 5rem 5%;
+  background-color: #f9fafb;
+}
+
+.contato__titulo {
+  margin-bottom: 2rem;
+}
+
+.contato__container {
+  display: flex;
+  gap: 2rem;
+}
+
+.contato__info p {
+  margin-bottom: 1rem;
+}
+
+.contato__formulario {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 1rem;
+}
+
+.contato__input,
+.contato__textarea {
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.contato__textarea {
+  min-height: 150px;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 768px) {
+  .cabecalho {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .cabecalho__menu {
+    flex-direction: column;
+    align-items: center;
+  }
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+  .servicos__grid {
+    grid-template-columns: 1fr;
+  }
+  .depoimentos__lista {
+    flex-direction: column;
+  }
+  .contato__container {
+    flex-direction: column;
+  }
+}
+
+/*# sourceMappingURL=estilos.css.map */

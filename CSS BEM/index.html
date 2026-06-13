@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Agência Criativa Web</title>
+
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+
+  <!--Use BEM só em 2 casos:
+
+✔ Caso 1: coisa está dentro de uma seção
+<section class="home">
+
+Tudo dentro dela vira:
+
+home__titulo
+home__texto
+home__botao
+✔ Caso 2: coisa depende do bloco
+<header class="cabecalho">
+
+Tudo dentro:
+
+cabecalho__menu
+cabecalho__link -->
+
+  <body>
+    <!-- =========================
+       CABEÇALHO
+  ========================== -->
+    <header class="cabecalho">
+      <h1 class="cabecalho__logo">Agência Criativa Web</h1>
+
+      <nav>
+        <ul class="cabecalho__menu">
+          <li>
+            <a class="cabecalho__link" href="#home">Home</a>
+          </li>
+
+          <li>
+            <a class="cabecalho__link" href="#sobre">Sobre</a>
+          </li>
+
+          <li>
+            <a class="cabecalho__link" href="#servicos">Serviços</a>
+          </li>
+
+          <li>
+            <a class="cabecalho__link" href="#depoimentos">Depoimentos</a>
+          </li>
+
+          <li>
+            <a class="cabecalho__link" href="#contato">Contato</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- =========================
+       HOME
+  ========================== -->
+    <section id="home" class="home">
+      <div class="home__conteudo">
+        <h2 class="home__titulo">
+          Transformamos ideias em experiências digitais
+        </h2>
+
+        <p class="home__texto">
+          Somos uma agência especializada em design moderno, desenvolvimento web
+          e branding.
+        </p>
+
+        <button class="home__botao">Conheça nossos serviços</button>
+      </div>
+
+      <div class="home__imagem">
+        <img
+          src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+          alt="Equipe trabalhando"
+        />
+      </div>
+    </section>
+
+    <!-- =========================
+       SOBRE
+  ========================== -->
+    <section id="sobre" class="sobre">
+      <h2 class="sobre__titulo">Sobre Nós</h2>
+
+      <p class="sobre__texto">
+        A Agência Criativa Web nasceu com o objetivo de criar soluções digitais
+        modernas e impactantes.
+      </p>
+
+      <p class="sobre__texto">
+        Trabalhamos com criatividade, inovação e foco em resultados.
+      </p>
+    </section>
+
+    <!-- =========================
+       SERVIÇOS
+  ========================== -->
+    <section id="servicos" class="servicos">
+      <h2 class="servicos__titulo">Nossos Serviços</h2>
+
+      <div class="servicos__grid">
+        <article class="servicos__card">
+          <h3 class="servicos__card-titulo">Design Gráfico</h3>
+
+          <p class="servicos__descricao">
+            Criação de identidades visuais modernas e profissionais.
+          </p>
+        </article>
+
+        <article class="servicos__card">
+          <h3 class="servicos__card-titulo">Desenvolvimento Web</h3>
+
+          <p class="servicos__descricao">
+            Desenvolvimento de sites responsivos e personalizados.
+          </p>
+        </article>
+
+        <article class="servicos__card">
+          <h3 class="servicos__card-titulo">Branding</h3>
+
+          <p class="servicos__descricao">
+            Estratégias de marca para fortalecer sua presença no mercado.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================
+       DEPOIMENTOS
+  ========================== -->
+    <section id="depoimentos" class="depoimentos">
+      <h2 class="depoimentos__titulo">Depoimentos</h2>
+
+      <div class="depoimentos__lista">
+        <article class="depoimentos__card">
+          <p class="depoimentos__texto">
+            "A Agência Criativa Web transformou nossa presença digital."
+          </p>
+
+          <span class="depoimentos__autor"> - João Silva </span>
+        </article>
+
+        <article class="depoimentos__card">
+          <p class="depoimentos__texto">
+            "Excelente trabalho! A equipe é criativa e atenciosa."
+          </p>
+
+          <span class="depoimentos__autor"> - Maria Oliveira </span>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================
+       CONTATO
+  ========================== -->
+    <section id="contato" class="contato">
+      <h2 class="contato__titulo">Contato</h2>
+
+      <div class="contato__container">
+        <div class="contato__info">
+          <p>Email: contato@agencia.com</p>
+
+          <p>Telefone: (31) 99999-9999</p>
+
+          <p>Endereço: Belo Horizonte - MG</p>
+        </div>
+
+        <form class="contato__formulario">
+          <input class="contato__input" type="text" placeholder="Seu nome" />
+
+          <input class="contato__input" type="email" placeholder="Seu email" />
+
+          <textarea
+            class="contato__textarea"
+            placeholder="Sua mensagem"
+          ></textarea>
+
+          <button class="contato__botao" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>
